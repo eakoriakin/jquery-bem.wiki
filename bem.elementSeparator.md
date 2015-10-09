@@ -1,4 +1,4 @@
-*Version added: 1.0.0*
+Version added: 1.0.0
 
 # Summary
 The separator that is used for separating the name of the block from the name of the element.
