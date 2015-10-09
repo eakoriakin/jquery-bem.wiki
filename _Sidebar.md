@@ -1,6 +1,3 @@
-# API
-[Bem.JS](/eakoryakin/Bem.JS/wiki/Bem.JS)
-
 # Fields
 [bem.elementSeparator](/eakoryakin/Bem.JS/wiki/bem.elementSeparator)  
 [bem.modifierSeparator](/eakoryakin/Bem.JS/wiki/bem.modifierSeparator)  
