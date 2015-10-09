@@ -1,1 +1,1 @@
-bem.elementSeparator
+Version added: 1.0.0
