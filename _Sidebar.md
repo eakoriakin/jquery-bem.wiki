@@ -1,4 +1,4 @@
-# Home
+# API
 [Bem.JS](/eakoryakin/Bem.JS/wiki/Bem.JS)
 
 # Fields
