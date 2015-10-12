@@ -1,1 +1,131 @@
-bem.elementModifier()
+# Overloads
+* [bem.elementModifier(blockName, elementName, modifier)](#bemelementmodifierblockname-elementName-modifier)
+* [bem.elementModifier(blockName, elementName, modifierName, modifierValue)](#bemelementmodifierblockname-elementName-modifiername-modifiervalue)
+* [bem.elementModifier(blockName, elementName, modifiers)](#bemelementmodifierblockname-elementName-modifiers)
+
+# bem.elementModifier(blockName, elementName, modifier)  
+Version added: 1.0.0
+
+## Summary
+Creates a CSS class of the element's modifier.
+
+## Returns
+
+A CSS class of the element's modifier.
+
+Type: `String`
+
+## Parameters
+**`blockName`**
+
+The name of the block.
+
+Type: `String`
+
+**`elementName`**
+
+The name of the element.
+
+Type: `String`
+
+**`modifier`**
+
+One or more modifiers, separated by a space.
+
+Type: `String`
+
+## Examples
+**Creating a CSS class of the element's modifier using the name of the block, the name of the element and a string of modifiers**
+
+    var elementModifierCssClass = bem.elementModifier(
+        'product',
+        'name',
+        'is-selected is-focused size_xs'
+    );
+
+Result:
+
+    'product__name_is-selected product__name_is-focused product__name_size_xs'
+
+# bem.elementModifier(blockName, elementName, modifierName, modifierValue)  
+Version added: 1.0.0
+
+## Summary
+Creates a CSS class of the element's modifier.
+
+## Returns
+
+A CSS class of the element's modifier.
+
+Type: `String`
+
+## Parameters
+**`blockName`**
+
+The name of the block.
+
+Type: `String`
+
+**`elementName`**
+
+The name of the element.
+
+Type: `String`
+
+**`modifierName`**
+
+The name of the modifier.
+
+Type: `String`
+
+**`modifierValue`**
+
+The value of the modifier.
+
+Type: `String`
+
+## Examples
+**Creating a CSS class of the element's modifier using the name of the block, the name of the element, the name of the modifier and the value of the modifier**
+
+    var elementModifierCssClass = bem.elementModifier('product', 'name', 'size', 'xs');
+
+Result:
+
+    'product__name_size_xs'
+
+# bem.elementModifier(blockName, elementName, modifiers)  
+Version added: 1.0.0
+
+## Summary
+Creates a CSS class of the element's modifier.
+
+## Returns
+A CSS class of the element's modifier.
+
+Type: `String`
+
+Parameters
+**`blockName`**
+
+The name of the block.
+
+Type: `String`
+
+**`elementName`**
+
+The name of the element.
+
+Type: `String`
+
+**`modifiers`**
+Type: Array
+A list of modifiers.
+Examples
+Example: Creating a CSS class of the element's modifier using the name of the block, the name of the element and a list of modifiers
+var elementModifierCssClass = bem.elementModifier(
+    "product",
+    "name",
+    [{ name: "is-selected" }, { name: "is-focused" }, { name: "size", value: "xs" }]
+);
+Result:
+"product__name_is-selected product__name_is-focused product__name_size_xs"
