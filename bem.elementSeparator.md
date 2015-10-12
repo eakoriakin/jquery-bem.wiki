@@ -27,9 +27,9 @@ Result:
 
 Code:
 
-    bem.elementSeparator = '-';
+    bem.elementSeparator = '--';
     var elementCssClass = bem.element('product', 'name');
 
 Result:
 
-    'product-name'
+    'product--name'
