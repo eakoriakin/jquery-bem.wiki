@@ -2,6 +2,7 @@
 * [bem.block(blockName, modifier)](#bemblockblockname-modifier)
 * [bem.block(blockName, modifier, cssClass)](#bemblockblockname-modifier-cssclass)
 * [bem.block(blockName, modifiers)](#bemblockblockname-modifiers)
+* [bem.block(blockName, modifiers, cssClasses)](#bemblockblockname-modifiers-cssclasses)
 
 # bem.block(blockName, modifier)  
 Version added: 1.0.0
@@ -110,3 +111,46 @@ Type: `Array`
 Result:
 
     'product product_is-selected product_is-focused product_size_xs'
+
+# bem.block(blockName, modifiers, cssClasses)  
+Version added: 1.0.0
+
+## Summary
+Creates a CSS class of the block.
+
+## Returns
+A CSS class of the block.
+
+Type: `String`
+
+## Parameters
+**`blockName`**
+
+The name of the block.
+
+Type: `String`
+
+**`modifiers`**
+
+A list of modifiers.
+
+Type: `Array`
+
+**`cssClasses`**
+
+A list of CSS classes.
+
+Type: `Array`
+
+## Examples
+**Creating a CSS class of the block using the name of the block, a list of modifiers and a list of CSS classes**
+
+    var blockCssClass = bem.block(
+        'product',
+        [{ name: 'is-selected' }, { name: 'is-focused' }, { name: 'size', value: 'xs' }],
+        ['clearfix']
+    );
+
+Result:
+
+    'product product_is-selected product_is-focused product_size_xs clearfix'
