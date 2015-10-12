@@ -73,3 +73,4 @@ Type: `String`
 Result:
 
     'product product_is-selected product_is-focused product_size_xs clearfix'
+
