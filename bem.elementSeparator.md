@@ -15,6 +15,8 @@ Type: `String`
 ## Examples
 **Creates a CSS class of the element with the default `elementSeparator`**:
 
+Code:
+
     var elementCssClass = bem.element('product', 'name');
 
 Result:
@@ -22,6 +24,8 @@ Result:
     'product__name'
 
 **Creates a CSS class of the element with a custom `elementSeparator`**:
+
+Code:
 
     bem.elementSeparator = '-';
     var elementCssClass = bem.element('product', 'name');
