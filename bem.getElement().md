@@ -178,7 +178,7 @@ The value of the modifier.
 Type: `String`
 
 ## Examples
-**Gets elements by the name of the block, the name of the element, the name of the modifier and the value of the modifier**
+**Gets elements by the name of the block, the name of the element, the name of the modifier and the value of the modifier**:
 
 HTML:
 
