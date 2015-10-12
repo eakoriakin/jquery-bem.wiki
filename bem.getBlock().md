@@ -131,7 +131,7 @@ The value of the modifier.
 Type: `String`
 
 ## Examples
-**Gets blocks by the name of the block, the name of the modifier and the value of the modifier**
+**Gets blocks by the name of the block, the name of the modifier and the value of the modifier**:
 
     <html>
     <body>
