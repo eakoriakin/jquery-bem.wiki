@@ -57,13 +57,18 @@ Result:
 
 The `$elements` variable will contain two elements with identifiers `name1` and `name2`.
 
-bem.getElement(blockName, elementName, modifier)
+# bem.getElement(blockName, elementName, modifier)  
 Version added: 1.0.0
-Summary
+
+## Summary
 Returns a list of matched elements.
-Returns
-Type: jQuery object
+
+## Returns
+
 A list of matched elements if there are any; otherwise - an empty list.
+
+Type: `jQuery object`
+
 ## Parameters
 **`blockName`**
 
@@ -76,44 +81,66 @@ Type: `String`
 The name of the element.
 
 Type: `String`
-modifier
-Type: String
+
+**`modifier`**
+
 One or more modifiers, separated by a space.
+
+Type: `String`
+
 Examples
-Example: Getting elements by the name of the block, the name of the element and the modifier
-<html>
-<body>
-    <div class="product">
-        <div id="name1" class="product__name"></div>
-        <div id="name2" class="product__name product__name_is-selected"></div>
-    </div>
-    <div class="product">
-        <div id="name3" class="product__name product__name_is-selected"></div>
-        <div class="product__price"></div>
-    </div>
-</body>
-</html>
-var $elements = bem.getElement("product", "name", "is-selected");
+**Gets elements by the name of the block, the name of the element and the modifier**:
+
+HTML:
+
+    <html>
+    <body>
+        <div class="product">
+            <div id="name1" class="product__name"></div>
+            <div id="name2" class="product__name product__name_is-selected"></div>
+        </div>
+        <div class="product">
+            <div id="name3" class="product__name product__name_is-selected"></div>
+            <div class="product__price"></div>
+        </div>
+    </body>
+    </html>
+
+Code:
+
+    var $elements = bem.getElement('product', 'name', 'is-selected');
+
 Result:
-The $elements variable will contain two elements with identifiers name2 and name3.
-Example: Getting elements by the name of the block, the name of the element and a string of modifiers
-<html>
-<body>
-    <div class="product">
-        <div id="name1" class="product__name"></div>
-        <div id="name2" class="product__name product__name_is-selected product__name_size_xs"></div>
-    </div>
-    <div class="product">
-        <div id="name3" class="product__name product__name_is-selected"></div>
-        <div id="name4" class="product__name product__name_is-selected product__name_size_xs product__name_is-focused"></div>
-        <div class="product__price"></div>
-    </div>
-</body>
-</html>
-var $elements = bem.getElement("product", "name", "is-selected size_xs");
+
+The `$elements` variable will contain two elements with identifiers `name2` and `name3`.
+
+**Gets elements by the name of the block, the name of the element and a string of modifiers**:
+
+HTML:
+
+    <html>
+    <body>
+        <div class="product">
+            <div id="name1" class="product__name"></div>
+                <div id="name2" class="product__name product__name_is-selected product__name_size_xs"></div>
+        </div>
+        <div class="product">
+            <div id="name3" class="product__name product__name_is-selected"></div>
+            <div id="name4" class="product__name product__name_is-selected product__name_size_xs product__name_is-focused"></div>
+            <div class="product__price"></div>
+        </div>
+    </body>
+    </html>
+
+Code:
+
+    var $elements = bem.getElement('product', 'name', 'is-selected size_xs');
+
 Result:
-The $elements variable will contain two elements with identifiers name2 and name4.
-bem.getElement(blockName, elementName, modifierName, modifierValue)
+
+    The `$elements` variable will contain two elements with identifiers `name2` and `name4`.
+
+# bem.getElement(blockName, elementName, modifierName, modifierValue)  
 Version added: 1.0.0
 Summary
 Returns a list of matched elements.
