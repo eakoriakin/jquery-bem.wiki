@@ -1,1 +1,1 @@
-jQuery.fn.getBlock()
+See http://kea.eqwad.com/bem-js/jquery.fn.getblock
