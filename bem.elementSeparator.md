@@ -13,7 +13,7 @@ Value: `'__'`
 Type: `String`
 
 ## Examples
-**Creates a CSS class of the element with the default `elementSeparator`**:
+**Creates a CSS class of the element with the default separator**:
 
 Code:
 
@@ -23,7 +23,7 @@ Result:
 
     'product__name'
 
-**Creates a CSS class of the element with a custom `elementSeparator`**:
+**Creates a CSS class of the element with a custom separator**:
 
 Code:
 
