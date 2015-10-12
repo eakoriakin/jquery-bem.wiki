@@ -1,7 +1,7 @@
 # Overloads
-* [bem.elementModifier(blockName, elementName, modifier)](#bemelementmodifierblockname-elementName-modifier)
-* [bem.elementModifier(blockName, elementName, modifierName, modifierValue)](#bemelementmodifierblockname-elementName-modifiername-modifiervalue)
-* [bem.elementModifier(blockName, elementName, modifiers)](#bemelementmodifierblockname-elementName-modifiers)
+* [bem.elementModifier(blockName, elementName, modifier)](#bemelementmodifierblockname-elementname-modifier)
+* [bem.elementModifier(blockName, elementName, modifierName, modifierValue)](#bemelementmodifierblockname-elementname-modifiername-modifiervalue)
+* [bem.elementModifier(blockName, elementName, modifiers)](#bemelementmodifierblockname-elementname-modifiers)
 
 # bem.elementModifier(blockName, elementName, modifier)  
 Version added: 1.0.0
