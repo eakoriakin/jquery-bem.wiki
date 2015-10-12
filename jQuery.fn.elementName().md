@@ -1,1 +1,1 @@
-jQuery.fn.elementName()
+See http://kea.eqwad.com/bem-js/jquery.fn.elementname
