@@ -122,7 +122,7 @@ HTML:
     <body>
         <div class="product">
             <div id="name1" class="product__name"></div>
-                <div id="name2" class="product__name product__name_is-selected product__name_size_xs"></div>
+            <div id="name2" class="product__name product__name_is-selected product__name_size_xs"></div>
         </div>
         <div class="product">
             <div id="name3" class="product__name product__name_is-selected"></div>
