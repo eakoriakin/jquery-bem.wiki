@@ -1,1 +1,1 @@
-jQuery.fn.hasModifier()
+See http://kea.eqwad.com/bem-js/jquery.fn.hasmodifier
