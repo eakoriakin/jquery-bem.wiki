@@ -1,1 +1,1 @@
-jQuery.fn.getElement()
+See http://kea.eqwad.com/bem-js/jquery.fn.getelement
