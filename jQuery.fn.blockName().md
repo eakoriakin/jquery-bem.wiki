@@ -1,1 +1,1 @@
-jQuery.fn.blockName()
+See http://kea.eqwad.com/bem-js/jquery.fn.blockname
