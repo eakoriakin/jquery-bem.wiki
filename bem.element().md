@@ -30,7 +30,7 @@ The name of the element.
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the element using the name of the block and the name of the element**
+**Creates a CSS class of the element using the name of the block and the name of the element**:
 
     var elementCssClass = bem.element('product', 'name');
 
@@ -70,7 +70,7 @@ One or more modifiers, separated by a space.
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the element using the name of the block, the name of the element and a string of modifiers**
+**Creates a CSS class of the element using the name of the block, the name of the element and a string of modifiers**:
 
     var elementCssClass = bem.element('product', 'name', 'is-selected is-focused size_xs');
 
@@ -115,7 +115,7 @@ One or more additional CSS classes, separated by a space.
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the element using the name of the block, the name of the element, a string of modifiers and a string of CSS classes**
+**Creates a CSS class of the element using the name of the block, the name of the element, a string of modifiers and a string of CSS classes**:
 
     var elementCssClass = bem.element('product', 'name', 'is-selected is-focused size_xs', 'clearfix');
 
@@ -154,7 +154,7 @@ A list of modifiers.
 Type: `Array`
 
 ## Examples
-**Creating a CSS class of the element using the name of the block, the name of the element and a list of modifiers**
+**Creates a CSS class of the element using the name of the block, the name of the element and a list of modifiers**:
 
     var elementCssClass = bem.element(
         'product',
@@ -203,7 +203,7 @@ A list of CSS classes.
 Type: `Array`
 
 ## Examples
-**Creating a CSS class of the element using the name of the block, the name of the element, a list of modifiers and a list of CSS classes**
+**Creates a CSS class of the element using the name of the block, the name of the element, a list of modifiers and a list of CSS classes**:
 
     var elementCssClass = bem.element(
         'product',
