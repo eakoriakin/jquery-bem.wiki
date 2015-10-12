@@ -88,7 +88,7 @@ One or more modifiers, separated by a space.
 
 Type: `String`
 
-Examples
+## Examples
 **Gets elements by the name of the block, the name of the element and the modifier**:
 
 HTML:
