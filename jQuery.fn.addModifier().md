@@ -1,1 +1,1 @@
-jQuery.fn.addModifier()
+See http://kea.eqwad.com/bem-js/jquery.fn.addmodifier
