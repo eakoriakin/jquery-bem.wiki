@@ -13,7 +13,7 @@ Value: `'__'`
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the element with the default `elementSeparator`**
+**Creates a CSS class of the element with the default `elementSeparator`**:
 
     var elementCssClass = bem.element('product', 'name');
 
@@ -21,7 +21,7 @@ Result:
 
     'product__name'
 
-**Creating a CSS class of the element with a custom `elementSeparator`**
+**Creates a CSS class of the element with a custom `elementSeparator`**:
 
     bem.elementSeparator = '-';
     var elementCssClass = bem.element('product', 'name');
