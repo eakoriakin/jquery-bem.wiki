@@ -13,7 +13,7 @@ Value: `'_'`
 Type: `String`
 
 ## Examples
-**Creates a CSS class of the element with the default `modifierSeparator`**:
+**Creates a CSS class of the element with the default separator**:
 
 Code:
 
@@ -23,7 +23,7 @@ Result:
 
     'product__name product__name_size_xs'
 
-**Creates a CSS class of the element with the new `modifierSeparator`**:
+**Creates a CSS class of the element with the new separator**:
 
 Code:
 
