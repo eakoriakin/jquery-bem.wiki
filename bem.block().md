@@ -143,7 +143,7 @@ A list of CSS classes.
 Type: `Array`
 
 ## Examples
-**Creates a CSS class of the block using the name of the block, a list of modifiers and a list of CSS classes**":
+**Creates a CSS class of the block using the name of the block, a list of modifiers and a list of CSS classes**:
 
     var blockCssClass = bem.block(
         'product',
