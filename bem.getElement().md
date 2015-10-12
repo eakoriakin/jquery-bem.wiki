@@ -1,10 +1,10 @@
 # Overloads
-* [bem.getElement(blockName, elementName)](bemgetelementblockname-elementname)
-* [bem.getElement(blockName, elementName, modifier)](bemgetelementblockname-elementname-modifier)
-* [bem.getElement(blockName, elementName, modifierName, modifierValue)](bemgetelementblockname-elementname-modifiername-modifiervalue)
-* [bem.getElement(blockName, elementName, context)](bemgetelementblockname-elementname-context)
-* [bem.getElement(blockName, elementName, modifier, context)](bemgetelementblockname-elementname-modifier-context)
-* [bem.getElement(blockName, elementName, modifierName, modifierValue, context)](bemgetelementblockname-elementname-modifiername-modifiervalue-context)
+* [bem.getElement(blockName, elementName)](#bemgetelementblockname-elementname)
+* [bem.getElement(blockName, elementName, modifier)](#bemgetelementblockname-elementname-modifier)
+* [bem.getElement(blockName, elementName, modifierName, modifierValue)](#bemgetelementblockname-elementname-modifiername-modifiervalue)
+* [bem.getElement(blockName, elementName, context)](#bemgetelementblockname-elementname-context)
+* [bem.getElement(blockName, elementName, modifier, context)](#bemgetelementblockname-elementname-modifier-context)
+* [bem.getElement(blockName, elementName, modifierName, modifierValue, context)](#bemgetelementblockname-elementname-modifiername-modifiervalue-context)
 
 # bem.getElement(blockName, elementName)  
 Version added: 1.0.0
