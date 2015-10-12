@@ -35,7 +35,7 @@ One or more modifiers, separated by a space.
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the element's modifier using the name of the block, the name of the element and a string of modifiers**
+**Creates a CSS class of the element's modifier using the name of the block, the name of the element and a string of modifiers**:
 
     var elementModifierCssClass = bem.elementModifier(
         'product',
@@ -85,7 +85,7 @@ The value of the modifier.
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the element's modifier using the name of the block, the name of the element, the name of the modifier and the value of the modifier**
+**Creates a CSS class of the element's modifier using the name of the block, the name of the element, the name of the modifier and the value of the modifier**:
 
     var elementModifierCssClass = bem.elementModifier('product', 'name', 'size', 'xs');
 
@@ -124,7 +124,7 @@ A list of modifiers.
 Type: `Array`
 
 ## Examples
-**Creating a CSS class of the element's modifier using the name of the block, the name of the element and a list of modifiers**
+**Creates a CSS class of the element's modifier using the name of the block, the name of the element and a list of modifiers**:
 
     var elementModifierCssClass = bem.elementModifier(
         'product',
