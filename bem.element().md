@@ -32,6 +32,8 @@ Type: `String`
 ## Examples
 **Creates a CSS class of the element using the name of the block and the name of the element**:
 
+Code:
+
     var elementCssClass = bem.element('product', 'name');
 
 Result:
@@ -71,6 +73,8 @@ Type: `String`
 
 ## Examples
 **Creates a CSS class of the element using the name of the block, the name of the element and a string of modifiers**:
+
+Code:
 
     var elementCssClass = bem.element('product', 'name', 'is-selected is-focused size_xs');
 
@@ -117,6 +121,8 @@ Type: `String`
 ## Examples
 **Creates a CSS class of the element using the name of the block, the name of the element, a string of modifiers and a string of CSS classes**:
 
+Code:
+
     var elementCssClass = bem.element('product', 'name', 'is-selected is-focused size_xs', 'clearfix');
 
 Result:
@@ -155,6 +161,8 @@ Type: `Array`
 
 ## Examples
 **Creates a CSS class of the element using the name of the block, the name of the element and a list of modifiers**:
+
+Code:
 
     var elementCssClass = bem.element(
         'product',
@@ -204,6 +212,8 @@ Type: `Array`
 
 ## Examples
 **Creates a CSS class of the element using the name of the block, the name of the element, a list of modifiers and a list of CSS classes**:
+
+Code:
 
     var elementCssClass = bem.element(
         'product',
