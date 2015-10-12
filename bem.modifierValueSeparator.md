@@ -1,18 +1,18 @@
 Version added: 1.0.0
 
-# Summary
+## Summary
 The separator that is used for separating the name of the modifier from the value of the modifier.
 
-# Description
+## Description
 By default in the BEM methodology for separating the name of the modifier from the value of the modifier the character `"_"` is used. This field allows to override this behavior and use any other character(s) as a separator.
 
-# Default value
+## Default value
 Value: `'_'`
 
-# Returns
+## Returns
 Type: `String`
 
-# Examples
+## Examples
 **Creating a CSS class of the element with the default `modifierValueSeparator`**
 
     var elementCssClass = bem.element('product', 'name', 'size_xs');
