@@ -29,7 +29,7 @@ One or more modifiers, separated by a space.
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the block using the name of the block and a string of modifiers**
+**Creates a CSS class of the block using the name of the block and a string of modifiers**:
 
     var blockCssClass = bem.block('product', 'is-selected is-focused size_xs');
 
@@ -68,7 +68,7 @@ One or more additional CSS classes, separated by a space.
 Type: `String`
 
 ## Examples
-**Creating a CSS class of the block using the name of the block, a string of modifiers and a string of CSS classes**
+**Creates a CSS class of the block using the name of the block, a string of modifiers and a string of CSS classes**:
 
     var blockCssClass = bem.block('product', 'is-selected is-focused size_xs', 'clearfix');
 
@@ -101,7 +101,7 @@ A list of modifiers.
 Type: `Array`
 
 ## Examples
-**Creating a CSS class of the block using the name of the block and a list of modifiers**
+**Creates a CSS class of the block using the name of the block and a list of modifiers**:
 
     var blockCssClass = bem.block(
         'product',
@@ -143,7 +143,7 @@ A list of CSS classes.
 Type: `Array`
 
 ## Examples
-**Creating a CSS class of the block using the name of the block, a list of modifiers and a list of CSS classes**
+**Creates a CSS class of the block using the name of the block, a list of modifiers and a list of CSS classes**":
 
     var blockCssClass = bem.block(
         'product',
