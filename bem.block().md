@@ -1,5 +1,5 @@
 # Overloads
-* [[my internal link|/#bemblockblockname-modifier]]
+* [[my internal link|bem.block()#bemblockblockname-modifier]]
 
 # bem.block(blockName, modifier)  
 Version added: 1.0.0
