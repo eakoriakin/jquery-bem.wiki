@@ -104,7 +104,7 @@ A CSS class of the element's modifier.
 
 Type: `String`
 
-Parameters
+##Parameters
 **`blockName`**
 
 The name of the block.
