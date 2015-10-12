@@ -118,14 +118,20 @@ The name of the element.
 Type: `String`
 
 **`modifiers`**
-Type: Array
+
 A list of modifiers.
-Examples
-Example: Creating a CSS class of the element's modifier using the name of the block, the name of the element and a list of modifiers
-var elementModifierCssClass = bem.elementModifier(
-    "product",
-    "name",
-    [{ name: "is-selected" }, { name: "is-focused" }, { name: "size", value: "xs" }]
-);
+
+Type: `Array`
+
+## Examples
+**Creating a CSS class of the element's modifier using the name of the block, the name of the element and a list of modifiers**
+
+    var elementModifierCssClass = bem.elementModifier(
+        'product',
+        'name',
+        [{ name: 'is-selected' }, { name: 'is-focused' }, { name: 'size', value: 'xs' }]
+    );
+
 Result:
-"product__name_is-selected product__name_is-focused product__name_size_xs"
+
+    'product__name_is-selected product__name_is-focused product__name_size_xs'
