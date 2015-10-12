@@ -31,6 +31,8 @@ Type: `String`
 ## Examples
 **Creates a CSS class of the block using the name of the block and a string of modifiers**:
 
+Code:
+
     var blockCssClass = bem.block('product', 'is-selected is-focused size_xs');
 
 Result:
@@ -70,6 +72,8 @@ Type: `String`
 ## Examples
 **Creates a CSS class of the block using the name of the block, a string of modifiers and a string of CSS classes**:
 
+Code:
+
     var blockCssClass = bem.block('product', 'is-selected is-focused size_xs', 'clearfix');
 
 Result:
@@ -102,6 +106,8 @@ Type: `Array`
 
 ## Examples
 **Creates a CSS class of the block using the name of the block and a list of modifiers**:
+
+Code:
 
     var blockCssClass = bem.block(
         'product',
@@ -144,6 +150,8 @@ Type: `Array`
 
 ## Examples
 **Creates a CSS class of the block using the name of the block, a list of modifiers and a list of CSS classes**:
+
+Code:
 
     var blockCssClass = bem.block(
         'product',
