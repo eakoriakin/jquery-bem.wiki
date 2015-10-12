@@ -1,1 +1,1 @@
-bem.getElement()
+See http://kea.eqwad.com/bem-js/bem.getelement
