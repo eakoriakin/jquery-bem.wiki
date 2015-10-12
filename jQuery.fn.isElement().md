@@ -1,1 +1,1 @@
-jQuery.fn.isElement()
+Sse http://kea.eqwad.com/bem-js/jquery.fn.iselement
