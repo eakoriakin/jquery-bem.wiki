@@ -1,16 +1,18 @@
+# Overloads
+* [[my internal link|bem.block(blockName, modifier)  ]]
+
+# bem.block(blockName, modifier)  
 Version added: 1.0.0
 
-# Overloads
-
-# Summary
+## Summary
 Creates a CSS class of the block.
 
-# Returns
+## Returns
 A CSS class of the block.
 
 Type: `String`
 
-# Parameters
+## Parameters
 **`blockName`**
 
 The name of the block.
@@ -23,4 +25,11 @@ One or more modifiers, separated by a space.
 
 Type: `String`
 
-# Examples
+## Examples
+**Creating a CSS class of the block using the name of the block and a string of modifiers**
+
+    var blockCssClass = bem.block('product', 'is-selected is-focused size_xs');
+
+Result:
+
+    'product product_is-selected product_is-focused product_size_xs'
