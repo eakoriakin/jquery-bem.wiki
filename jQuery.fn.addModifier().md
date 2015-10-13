@@ -1,7 +1,7 @@
 # Overloads
-* [jQuery.fn.addModifier(modifier)](jqueryfnaddmodifiermodifier)
-* [jQuery.fn.addModifier(modifierName, modifierValue)](jqueryfnaddmodifiermodifiername-modifiervalue)
-* [jQuery.fn.addModifier(modifiers)](jqueryfnaddmodifiermodifiers)
+* [jQuery.fn.addModifier(modifier)](#jqueryfnaddmodifiermodifier)
+* [jQuery.fn.addModifier(modifierName, modifierValue)](#jqueryfnaddmodifiermodifiername-modifiervalue)
+* [jQuery.fn.addModifier(modifiers)](#jqueryfnaddmodifiermodifiers)
 
 # jQuery.fn.addModifier(modifier)  
 Version added: 1.0.0
