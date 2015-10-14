@@ -76,7 +76,7 @@ One or more modifiers, separated by a space.
 Type: `String`
 
 ## Examples
-**`Gets blocks by the name of the block and the modifier`**
+**Gets blocks by the name of the block and the modifier**:
 
 HTML:
 
