@@ -102,6 +102,7 @@ Code:
 Result:
 
 The `$blocks` variable will contain two blocks with identifiers `product3` and `product4`.
+
 **Gets blocks by the name of the block and a string of modifiers**:
 
 HTML:
