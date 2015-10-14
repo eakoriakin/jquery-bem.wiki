@@ -178,7 +178,9 @@ HTML:
 
 Code:
 
-    $('.product').removeModifier([{ name: 'is-selected' }, { name: 'size', value: 'xs' }]);
+    $('.product').removeModifier(
+        [{ name: 'is-selected' }, { name: 'size', value: 'xs' }]
+    );
 
 Result:
 
@@ -202,7 +204,9 @@ HTML:
 
 Code:
 
-    $('.product__name').removeModifier([{ name: 'is-selected' }, { name: 'size', value: 'xs' }]);
+    $('.product__name').removeModifier(
+        [{ name: 'is-selected' }, { name: 'size', value: 'xs' }]
+    );
 
 Result:
 
