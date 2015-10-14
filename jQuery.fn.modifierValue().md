@@ -1,6 +1,6 @@
 # Overloads
-* [jQuery.fn.modifierValue(modifierName)](#jqueryfnmodifiervaluemodifiername))
-* [jQuery.fn.modifierValue(modifierName, modifierValue)](#jqueryfnmodifiervaluemodifiername-modifiervalue))
+* [jQuery.fn.modifierValue(modifierName)](#jqueryfnmodifiervaluemodifiername)
+* [jQuery.fn.modifierValue(modifierName, modifierValue)](#jqueryfnmodifiervaluemodifiername-modifiervalue)
 
 # jQuery.fn.modifierValue(modifierName)  
 Version added: 1.0.0
