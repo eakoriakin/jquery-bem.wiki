@@ -96,6 +96,7 @@ HTML:
     </html>
 
 Code:
+
     var $blocks = $('.products').getBlock('product', 'is-selected');
 
 Result:
