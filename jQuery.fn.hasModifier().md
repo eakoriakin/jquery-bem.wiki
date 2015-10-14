@@ -203,7 +203,9 @@ HTML:
 
 Code:
 
-    var hasModifier = $('.product').hasModifier([{ name: 'is-selected' }, { name: 'size', value: 'xs' }]);
+    var hasModifier = $('.product').hasModifier(
+        [{ name: 'is-selected' }, { name: 'size', value: 'xs' }]
+    );
 
 Result:
 
@@ -223,7 +225,9 @@ HTML:
 
 Code:
 
-    var hasModifier = $('.product__name').hasModifier([{ name: 'is-selected' }, { name: 'size', value: 'xs' }]);
+    var hasModifier = $('.product__name').hasModifier(
+        [{ name: 'is-selected' }, { name: 'size', value: 'xs' }]
+    );
 
 Result:
 
