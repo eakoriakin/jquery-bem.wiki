@@ -181,7 +181,7 @@ Type: `String`
 
 The value of the modifier.
 
-Type: String
+Type: `String`
 
 ## Examples
 **Gets elements by the name of the element, the name of the modifier and the value of the modifier**:
